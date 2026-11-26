@@ -1,0 +1,14 @@
+=====================================
+  CodeX Trio - Mixed Knowledge Quiz
+=====================================
+15 questions | 1 mark each | No negative marking
+
+1. Start Quiz
+2. View Rules
+3. Exit
+Choose (1-3): Invalid choice! Enter 1, 2 or 3.
+
+1. Start Quiz
+2. View Rules
+3. Exit
+Choose (1-3): Thank you for playing!

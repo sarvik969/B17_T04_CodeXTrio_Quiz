@@ -1,0 +1,140 @@
+=====================================
+  CodeX Trio - Mixed Knowledge Quiz
+=====================================
+15 questions | 1 mark each | No negative marking
+
+1. Start Quiz
+2. View Rules
+3. Exit
+Choose (1-3): 
+Question 1/15 [Science]
+Which planet is called the Red Planet?
+A) Earth
+B) Mars
+C) Venus
+D) Jupiter
+Your answer (A/B/C/D): Correct! +1 point
+
+Question 2/15 [Science]
+What gas do plants absorb for photosynthesis?
+A) Oxygen
+B) Nitrogen
+C) Carbon dioxide
+D) Hydrogen
+Your answer (A/B/C/D): Correct! +1 point
+
+Question 3/15 [Science]
+What is the SI unit of force?
+A) Joule
+B) Watt
+C) Pascal
+D) Newton
+Your answer (A/B/C/D): Correct! +1 point
+
+Question 4/15 [Science]
+How many bones are typically in an adult human body?
+A) 206
+B) 201
+C) 210
+D) 196
+Your answer (A/B/C/D): Correct! +1 point
+
+Question 5/15 [Science]
+At standard atmospheric pressure, water boils at?
+A) 90 C
+B) 100 C
+C) 80 C
+D) 120 C
+Your answer (A/B/C/D): Correct! +1 point
+
+Question 6/15 [General Knowledge]
+What is the capital of India?
+A) Mumbai
+B) Jaipur
+C) New Delhi
+D) Kolkata
+Your answer (A/B/C/D): Correct! +1 point
+
+Question 7/15 [General Knowledge]
+Which is the largest ocean?
+A) Atlantic
+B) Indian
+C) Arctic
+D) Pacific
+Your answer (A/B/C/D): Correct! +1 point
+
+Question 8/15 [General Knowledge]
+How many colors are in the Indian national flag?
+A) Three
+B) Four
+C) Two
+D) Five
+Your answer (A/B/C/D): Correct! +1 point
+
+Question 9/15 [General Knowledge]
+Which country is home to the Great Pyramid of Giza?
+A) Greece
+B) Egypt
+C) Mexico
+D) Italy
+Your answer (A/B/C/D): Correct! +1 point
+
+Question 10/15 [General Knowledge]
+Which is the smallest continent by land area?
+A) Europe
+B) Antarctica
+C) Australia
+D) Africa
+Your answer (A/B/C/D): Correct! +1 point
+
+Question 11/15 [Computer]
+What does CPU stand for?
+A) Computer Processing Utility
+B) Central Program Unit
+C) Control Processing Unit
+D) Central Processing Unit
+Your answer (A/B/C/D): Correct! +1 point
+
+Question 12/15 [Computer]
+Which symbol ends most C statements?
+A) Semicolon
+B) Colon
+C) Comma
+D) Period
+Your answer (A/B/C/D): Correct! +1 point
+
+Question 13/15 [Computer]
+Which loop checks its condition after the body?
+A) for
+B) do-while
+C) while
+D) nested for
+Your answer (A/B/C/D): Correct! +1 point
+
+Question 14/15 [Computer]
+Which header declares printf in C?
+A) stdlib.h
+B) string.h
+C) stdio.h
+D) math.h
+Your answer (A/B/C/D): Correct! +1 point
+
+Question 15/15 [Computer]
+Which operator compares two values for equality in C?
+A) =
+B) !=
+C) >=
+D) ==
+Your answer (A/B/C/D): Correct! +1 point
+
+========== FINAL RESULT ==========
+Score: 15/15
+Percentage: 100.00%
+Science: 5/5 | GK: 5/5 | Computer: 5/5
+Performance: Excellent
+==================================
+
+1. Start Quiz
+2. View Rules
+3. Exit
+Choose (1-3): Thank you for playing!
